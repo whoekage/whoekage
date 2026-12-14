@@ -1,7 +1,7 @@
 ### Phail Sharq (`@whoekage`)
 
-Independent ML systems researcher & software engineer based in Almaty, Kazakhstan.  
-Most of my day-to-day production development lives in private/corporate GitLab; this GitHub hosts my **open-source ML systems research** on a single 24 GiB RTX 4090.
+CTO at [Innoforce](https://innoforce.kz) ([Avtobys](https://avtobys.kz) — urban mobility & transit payments across 20+ cities in Kazakhstan) by day.  
+Day-to-day production work lives in private GitLab; this GitHub hosts my **independent, personal open-source ML systems research** on a single 24 GiB RTX 4090 (plus upstream open-source contributions such as `nodejs/node`).
 
 - **Research Notes / Blog:** **[whoekage.github.io](https://whoekage.github.io)**
 - **Main ML Repository:** **[whoekage/single-gpu-moe](https://github.com/whoekage/single-gpu-moe)** — custom `VQ4_8/10/12/15` CUDA kernels (`MMVQ` + `MMQ`) for `llama.cpp`, `LLAMA_GRAPH_SLOTS=1` (74-LOC speculative-decoding graph cache), 93 Lean 4 formal proofs, native PyTorch LoRA/RL over packed VQ weights, and a C++ MoE/Engram activation tracer.
