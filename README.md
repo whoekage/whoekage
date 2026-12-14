@@ -1,10 +1,13 @@
 ### Phail Sharq (`@whoekage`)
 
 CTO at [Innoforce](https://innoforce.kz) ([Avtobys](https://avtobys.kz) — urban mobility & transit payments across 20+ cities in Kazakhstan) by day.  
-Day-to-day production work lives in private GitLab; this GitHub hosts my **independent, personal open-source ML systems research** on a single 24 GiB RTX 4090 (plus upstream open-source contributions such as `nodejs/node`).
+Corporate production work lives in private GitLab; this GitHub hosts three independent open-source tracks:
 
-- **Research Notes / Blog:** **[whoekage.github.io](https://whoekage.github.io)**
-- **Main ML Repository:** **[whoekage/single-gpu-moe](https://github.com/whoekage/single-gpu-moe)** — custom `VQ4_8/10/12/15` CUDA kernels (`MMVQ` + `MMQ`) for `llama.cpp`, `LLAMA_GRAPH_SLOTS=1` (74-LOC speculative-decoding graph cache), 93 Lean 4 formal proofs, native PyTorch LoRA/RL over packed VQ weights, and a C++ MoE/Engram activation tracer.
+- **ML Systems Research (Single RTX 4090):**
+  - **[whoekage.github.io](https://whoekage.github.io)** — research notes on MoE quantization, custom CUDA kernels, on-policy RL, and formal verification.
+  - **[whoekage/single-gpu-moe](https://github.com/whoekage/single-gpu-moe)** — custom `VQ4_8/10/12/15` CUDA kernels (`MMVQ` + `MMQ`) for `llama.cpp`, `LLAMA_GRAPH_SLOTS=1` (74-LOC speculative-decoding graph cache), 93 Lean 4 formal proofs, native PyTorch LoRA/RL over packed VQ weights, and a C++ MoE/Engram activation tracer.
+- **Upstream Open-Source Contributions:** runtime & ecosystem patches for **[nodejs/node](https://github.com/nodejs/node)** and Node.js infrastructure libraries (e.g., [porsager/postgres](https://github.com/porsager/postgres)).
+- **Personal Engineering Tools:** **[whoekage/bunny-route](https://github.com/whoekage/bunny-route)** (Express-inspired RabbitMQ client for Node.js/TypeScript with middleware, retry, RPC, and dead-letter queues) and upcoming non-ML backend/systems tools.
 - **Contact:** [sharkaev.ph@gmail.com](mailto:sharkaev.ph@gmail.com)
 
 #### Latest Single-RTX-4090 Highlights ([Read Post #1 →](https://whoekage.github.io/posts/single-4090-vq4-moe-95k.html))
